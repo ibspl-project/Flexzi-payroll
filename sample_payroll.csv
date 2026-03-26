@@ -1,0 +1,11 @@
+employee_id,name,department,basic_salary,allowances,working_days,lop_days
+EMP001,Rajesh Kumar,Engineering,50000,10000,22,0
+EMP002,Priya Sharma,Marketing,45000,8000,20,2
+EMP003,Amit Patel,Sales,40000,7000,22,1
+EMP004,Sneha Reddy,HR,38000,6000,21,1
+EMP005,Vikram Singh,Finance,52000,11000,22,0
+EMP006,Anita Desai,Engineering,48000,9000,19,3
+EMP007,Rahul Verma,Operations,42000,7500,22,0
+EMP008,Kavita Nair,Marketing,43000,8500,20,2
+EMP009,Suresh Iyer,IT,55000,12000,22,0
+EMP010,Meena Joshi,Customer Support,35000,5000,22,0
